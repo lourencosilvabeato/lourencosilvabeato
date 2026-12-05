@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I am Lourenço Beato</h1>
-<h3 align="center">AI Engineer | LLMs, RAG & AI Agents</h3>
+<h3 align="center">AI Engineer | Machine Learning, LLMs & AI Agents</h3>
 
 <p align="center">
   <a href="mailto:lourenco.silva.beato@gmail.com">📫 lourenco.silva.beato@gmail.com</a> &nbsp;|&nbsp;
@@ -12,10 +12,11 @@
 
 <p align="left">
   Computer Science & Engineering graduate from <strong>Universidade Nova de Lisboa (NOVA FCT)</strong>, currently working as an <strong>Associate AI Engineer</strong>.<br>
-  I build <strong>LLM-powered applications</strong> end to end, from requirements to deployed endpoints: RAG pipelines, tool-calling agents and integration into existing applications.<br>
-  I also evaluate and safeguard them, with <strong>eval harnesses</strong>, <strong>LLM-as-judge grading</strong>, <strong>guardrails</strong> (PII detection, prompt-injection defences) and <strong>LLMOps</strong> tracking.<br>
-  Benchmarked <strong>AI coding agents</strong> (Claude Code, Codex, Cursor, GitHub Copilot), explored <strong>MCP</strong> and API integrations, and built full-stack web platforms entirely through AI tooling, acting as architect and validator.<br>
-  Passionate about <strong>Artificial Intelligence</strong> (Generative AI, LLMs and model architecture) and increasingly about how AI systems behave and affect <strong>people and society</strong>, drawing on psychology, philosophy and political science.<br>
+  I build <strong>ML and AI solutions</strong> end to end, from data investigation to production: forecasting models, data pipelines and client-facing dashboards.<br>
+  I take models to production with validation, retraining and monitoring, and turn complex analyses into clear, actionable findings.<br>
+  I also build <strong>LLM-powered agents</strong> with tool integrations, and safeguard them with evaluation and guardrails.<br>
+  Benchmarked <strong>AI coding agents</strong> (Claude Code, Codex, Cursor, GitHub Copilot), explored MCP and API integrations, and built full-stack web platforms entirely through AI tooling, acting as architect and validator.<br>
+  Passionate about Artificial Intelligence (Generative AI, LLMs and model architecture) and increasingly about how AI systems behave and affect people and society, drawing on psychology, philosophy and political science.<br>
   <br>
   🌍 Based in Lisbon, Portugal &nbsp;|&nbsp; 🎓 Erasmus+ in Dresden, Germany &nbsp;|&nbsp; ✈️ 25+ countries visited &nbsp;|&nbsp; 🗣️ PT · EN · ES · IT
 </p>
