@@ -12,10 +12,10 @@
 
 <p align="left">
   Computer Science & Engineering graduate from <strong>Universidade Nova de Lisboa (NOVA FCT)</strong>, currently working as an <strong>Associate AI Engineer</strong>.<br>
-  I build <strong>ML and AI solutions</strong> end to end, from data investigation to production: forecasting models, data pipelines and client-facing dashboards.<br>
-  I take models to production with validation, retraining and monitoring, and turn complex analyses into clear, actionable findings.<br>
-  I also build <strong>LLM-powered agents</strong> with tool integrations, and safeguard them with evaluation and guardrails.<br>
-  Benchmarked <strong>AI coding agents</strong> (Claude Code, Codex, Cursor, GitHub Copilot), explored MCP and API integrations, and built full-stack web platforms entirely through AI tooling, acting as architect and validator.<br>
+  I build <strong>ML and AI solutions</strong> end to end, from data investigation to production: forecasting models on time-series data, with feature engineering, validation against baselines and production pipelines for scheduled retraining, model versioning and monitoring.<br>
+  I also perform root-cause analysis on large datasets and turn the findings into dashboards and automated alerts.<br>
+  On the LLM side, I build <strong>agents</strong> with tool calling through MCP servers, safeguard them with guardrails (PII protection, prompt-injection defences) and evaluate them with golden test sets, LLM-as-judge grading and regression runs.<br>
+  Benchmarked AI coding agents (Claude Code, Codex, Cursor, GitHub Copilot), explored MCP and API integrations, and built full-stack web platforms entirely through AI tooling, acting as architect and validator.<br>
   Passionate about Artificial Intelligence (Generative AI, LLMs and model architecture) and increasingly about how AI systems behave and affect people and society, drawing on psychology, philosophy and political science.<br>
   <br>
   🌍 Based in Lisbon, Portugal &nbsp;|&nbsp; 🎓 Erasmus+ in Dresden, Germany &nbsp;|&nbsp; ✈️ 25+ countries visited &nbsp;|&nbsp; 🗣️ PT · EN · ES · IT
